@@ -17,6 +17,7 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run check
+      - run: node tests/test_browser_preview.cjs
       - run: pip install -r requirements-dev.txt
       - run: python -m playwright install --with-deps chromium
       - name: Real Chromium smoke

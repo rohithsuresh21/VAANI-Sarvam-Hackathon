@@ -78,7 +78,7 @@ npm test
 npm run check
 ```
 
-Raw evidence lives in `evidence/checkpoint3/`. Baseline was V2 revision 828de45 plus the setup-only launcher revision a79f847. The updated source is isolated from previous V2 deliverables. The rendered evidence is a separately linked MP4; optional reproduction uses Pillow + FFmpeg with `scripts/render_stranger_audit.py`, `--evidence evidence/checkpoint3`, `--work recordings/render`, `--sound evidence/checkpoint3/transition-cue.wav`, and `--output recordings/audit.mp4`.
+Selected non-recording evidence is available under `evidence/final/`; raw recordings and private packaging artifacts are not included in this public repository. Baseline was V2 revision 828de45 plus the setup-only launcher revision a79f847. The updated source is isolated from previous V2 deliverables. The rendered evidence is the public MP4 linked from the README. The optional original rendering script is provided as reference, but its raw recording and transition-cue inputs are not included.
 
 ## Official checkpoint: remaining step
 
