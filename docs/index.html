@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f4ec" />
+    <meta
+      name="description"
+      content="Turn your multilingual voice note into a grounded, achievable focus plan."
+    />
+    <title>VAANI — Voice to action</title>
+    <link rel="stylesheet" href="./static/styles.css" />
+    <script src="./static/examples.js" defer></script>
+    <script src="./static/preview-engine.js" defer></script>
+    <script src="./static/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Vaani home"
+        ><span class="mark"><i></i><i></i><i></i><i></i></span
+        ><strong>vaani<span>.</span></strong></a
+      >
+      <nav>
+        <a href="#workspace" class="active">Workspace</a
+        ><a href="#saved">My actions</a><a href="#pipeline">How it works</a>
+      </nav>
+      <div class="connection" id="connection">
+        <span class="dot"></span><span>Connecting…</span>
+      </div>
+    </header>
+    <main class="main" id="workspace">
+      <aside class="judge-note"><strong>Try VAANI without an API key.</strong> This preview runs typed-note rules and the focus planner in your browser. Voice and model calls are disabled here. <a href="https://github.com/rohithsuresh21/VAANI-Sarvam-Hackathon">Full source &amp; live-mode setup</a> · <a href="https://drive.google.com/file/d/1cz7SMciIVMh1is12mBEf9BfngqZrCmxp/view?usp=drivesdk">Actual Sarvam demo</a>.</aside>
+      <section class="intro">
+        <div>
+          <div class="eyebrow">Voice to action</div>
+          <h1>Make the next move<span class="accent">.</span></h1>
+          <p>Speak naturally. Review what you meant. Start with what matters.</p>
+        </div>
+        <div class="intro-aside">
+          <span>Public browser-only preview</span>
+          <div class="model-label">Live Sarvam workflow in the full prototype</div>
+        </div>
+      </section>
+      <section class="workspace-grid">
+        <section class="panel input-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Capture a note</h2>
+              <p class="subtle">Speak, upload or type in your own language.</p>
+            </div>
+
+          </div>
+          <div class="voice-box" id="voice-box">
+            <div class="record-indicator">
+              <span class="wave"
+                ><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span
+              ><span id="record-time">00:00</span>
+            </div>
+            <button
+              id="record"
+              class="record-btn"
+              aria-label="Start voice recording"
+              aria-describedby="capture-mode"
+              disabled
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              >
+                <rect x="9" y="2" width="6" height="12" rx="3" />
+                <path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8" /></svg
+              ><span id="record-label">Record a note</span>
+            </button>
+            <span class="voice-help" id="voice-help">Up to 30 seconds</span>
+            <label class="upload"
+              >Upload audio
+              <input id="upload" type="file" accept="audio/*,video/webm" aria-describedby="capture-mode" disabled
+            /></label>
+          </div>
+          <p class="capture-mode" id="capture-mode" aria-live="polite">Checking capture availability…</p>
+          <label for="transcript" class="input-label"
+            >Transcript · editable <span id="char-count">0 / 3600</span></label
+          >
+          <textarea
+            id="transcript"
+            maxlength="3600"
+            placeholder="Type what you need to get done. Use Tamil, Hindi, English, or a mix."
+            rows="4"
+          ></textarea>
+          <div class="examples">
+            <span>Try an example</span
+            ><button data-sample="tamil">தமிழ் + English</button
+            ><button data-sample="hindi">हिन्दी + English</button
+            ><button data-sample="english">English</button>
+          </div>
+          <div class="config">
+            <label
+              >Focus budget
+              <select id="budget">
+                <option value="30">30 min</option>
+                <option value="45">45 min</option>
+                <option selected value="60">60 min</option>
+                <option value="90">90 min</option>
+                <option value="120">120 min</option>
+              </select></label
+            >
+            <label
+              >Read-back language
+              <select id="language">
+                <option value="en-IN">English</option>
+                <option value="ta-IN">Tamil</option>
+                <option value="hi-IN">Hindi</option>
+                <option value="te-IN">Telugu</option>
+                <option value="bn-IN">Bengali</option>
+                <option value="kn-IN">Kannada</option>
+                <option value="ml-IN">Malayalam</option>
+                <option value="mr-IN">Marathi</option>
+                <option value="gu-IN">Gujarati</option>
+                <option value="pa-IN">Punjabi</option>
+                <option value="od-IN">Odia</option>
+              </select></label
+            >
+          </div>
+          <button id="analyze" class="primary">
+            Build draft <span>→</span>
+          </button>
+          <div class="draft-alternatives"><button id="preview" class="text-button" hidden>Load prepared example · no API</button><button id="local" class="text-button">Use local rules · no API</button></div>
+          <p id="alert" role="status" aria-live="polite"></p>
+          <p class="privacy">
+            Live analysis sends your note to Sarvam. Local rules run on this server without a Sarvam request.
+          </p>
+          <section class="ledger" id="ledger" hidden>
+            <div class="ledger-heading"><h3>Source ledger</h3><span id="ledger-summary"></span></div>
+            <p class="subtle">Select a reference to trace its action. Unclassified does not mean irrelevant.</p>
+            <div id="ledger-list"></div>
+          </section>
+        </section>
+        <section class="panel output-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Review your actions</h2>
+              <p class="subtle">Every draft is linked to your original words.</p>
+            </div>
+
+          </div>
+          <div id="empty" class="empty">
+            <h3>A clear plan starts with your words.</h3>
+            <p>Record a note, type a commitment, or choose an example. Then review the source and decide what to do.</p>
+          </div>
+          <div id="result" hidden>
+            <div class="source-strip">
+              <span id="source-label" class="status-label"></span
+              ><span id="result-summary"></span>
+            </div>
+            <div class="metrics">
+              <div>
+                <strong id="metric-grounded">0</strong
+                ><span>Draft actions</span>
+              </div>
+              <div>
+                <strong id="metric-rejected">0</strong><span>Withheld spans</span>
+              </div>
+              <div>
+                <strong id="metric-minutes">0</strong><span>Focus min</span>
+              </div>
+            </div>
+            <div id="tasks" class="task-list"></div>
+            <div id="rejected" class="warning-detail" hidden></div>
+            <section class="budget-review">
+              <div class="budget-heading"><h3>Focus budget</h3><span id="budget-summary"></span></div>
+              <div id="budget-bar" class="budget-bar" role="img" aria-label="No focus plan"></div>
+              <div id="budget-legend" class="budget-legend"></div>
+              <p class="subtle">Starter blocks are optimized for priority and coverage. Unresolved actions stay unscheduled.</p>
+            </section>
+            <div class="actions">
+              <button id="save" class="primary">
+                Confirm selected actions <span>→</span></button
+              ><button id="download" class="outline">Export JSON</button>
+            </div>
+            <div class="readback">
+              <div>
+                <span class="section-kicker">Read-back</span>
+                <p id="reply"></p>
+              </div>
+              <button
+                id="speak"
+                class="outline"
+                aria-label="Listen to native-language read-back"
+              >
+                Listen
+              </button>
+            </div>
+            <audio id="player" controls hidden></audio>
+            <p class="subtle">
+              Exact evidence is checked automatically; meanings and suggested
+              estimates still need your review.
+            </p>
+          </div>
+        </section>
+      </section>
+      <section class="panel focus-panel" id="saved">
+        <div class="panel-heading">
+          <div>
+            <h2>Make it happen</h2>
+          </div>
+
+        </div>
+        <div class="focus-grid">
+          <div class="focus-col">
+            <h3>Today's focus blocks</h3>
+            <p class="subtle">
+              Confirm actions before starting a focus block.
+            </p>
+            <div id="focus-list" class="focus-list">
+              <p class="empty-inline">No focus blocks yet.</p>
+            </div>
+          </div>
+          <div class="timer-card">
+            <div class="section-kicker">FOCUS TIMER</div>
+            <div id="timer" class="timer">25:00</div>
+            <p id="timer-title">Choose a confirmed focus block.</p>
+            <div class="timer-buttons">
+              <button id="timer-toggle" class="outline" disabled>Start</button
+              ><button id="timer-reset" class="text-button">Reset</button>
+            </div>
+          </div>
+        </div>
+        <div class="saved-heading">
+          <h3>Confirmed actions <span id="saved-count">0</span></h3>
+          <button id="clear-completed" class="text-button">
+            Clear completed
+          </button>
+        </div>
+        <div id="saved-list">
+          <p class="empty-inline">
+            Confirmed actions will stay on this device.
+          </p>
+        </div>
+      </section>
+      <section id="pipeline" class="pipeline">
+        <div>
+          <div class="section-kicker">HOW IT WORKS</div>
+          <h2>Grounded, not guessed.</h2>
+        </div>
+        <div class="pipeline-steps">
+          <div>
+            <span>01 / SAARAS</span><strong>Hear</strong>
+            <p>Code-mixed speech → editable transcript</p>
+          </div>
+          <div>
+            <span>02 / SARVAM 105B</span><strong>Extract</strong>
+            <p>Structured tasks with verbatim evidence</p>
+          </div>
+          <div>
+            <span>03 / VAANI</span><strong>Verify</strong>
+            <p>Exact source offsets, cautious date checks, bounded planning</p>
+          </div>
+          <div>
+            <span>04 / BULBUL</span><strong>Read back</strong>
+            <p>Optional native-language confirmation</p>
+          </div>
+        </div>
+        <div id="trace" class="trace" hidden>
+          <h3>Live request trace</h3>
+          <div id="trace-list"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span
+        >vaani<span class="accent">.</span> / built for the Sarvam Year-End
+        Hackathon</span
+      ><span>Drafts require your approval.</span>
+    </footer>
+  </body>
+</html>
