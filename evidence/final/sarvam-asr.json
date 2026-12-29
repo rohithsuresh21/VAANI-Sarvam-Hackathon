@@ -1,0 +1,34 @@
+{
+  "01a": {
+    "http_status": "200",
+    "model": "saaras:v4",
+    "latency_ms": 7635,
+    "transcript": "For checkpoint 3, we tested Vani using an automated first-time user agent. During the test, we noticed that the voice recording button appeared available even when the voice capture wasn't configured. This created an under-system obstacle.",
+    "request_id": "20261227_d40059b2-b1c6-4c99-bc31-3080ae4bd4be",
+    "language_code": "en-IN"
+  },
+  "01b": {
+    "http_status": "200",
+    "model": "saaras:v4",
+    "latency_ms": 4221,
+    "transcript": "We fixed it by clearly indicating unavailable features and guiding users towards text inputs. After the improvement, the agent completed the entire workflow without any blocked interactions on both desktop and mobile.",
+    "request_id": "20261227_2952e76a-400e-4abf-964e-070919318ada",
+    "language_code": "en-IN"
+  },
+  "02": {
+    "http_status": "200",
+    "model": "saaras:v4",
+    "latency_ms": 4111,
+    "transcript": "I need to submit my lab report today. I need to revise Skycross tomorrow. I might watch a movie.",
+    "request_id": "20261227_b21a9566-cb05-4978-8108-8590a73fab74",
+    "language_code": "en-IN"
+  },
+  "03": {
+    "http_status": "200",
+    "model": "saaras:v4",
+    "latency_ms": 4078,
+    "transcript": "During our automated usability test, we discovered an unnecessary obstacle in the voice recording workflow. We fixed it, making the experience easier for first-time users.",
+    "request_id": "20261227_00627597-31ff-4b5d-978a-eb6401e44288",
+    "language_code": "en-IN"
+  }
+}

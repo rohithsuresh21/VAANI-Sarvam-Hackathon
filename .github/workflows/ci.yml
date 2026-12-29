@@ -1,0 +1,31 @@
+name: Verification
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m compileall -q app
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+      - run: pip install -r requirements-dev.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Real Chromium smoke
+        run: |
+          uvicorn app.main:app --host 127.0.0.1 --port 8765 > /tmp/vaani-ci.log 2>&1 &
+          server=$!
+          trap 'kill $server 2>/dev/null || true' EXIT
+          for i in $(seq 1 40); do curl -sf http://127.0.0.1:8765/api/status >/dev/null && break; sleep .25; done
+          python tests/browser_v2.py --url http://127.0.0.1:8765
+          python tests/browser_cp3.py --url http://127.0.0.1:8765 --output /tmp/vaani-cp3
+          python scripts/stranger_agent.py --url http://127.0.0.1:8765 --output /tmp/vaani-agent-desktop --version ci --persona voice-first --no-video
+          python scripts/stranger_agent.py --url http://127.0.0.1:8765 --output /tmp/vaani-agent-mobile --version ci --persona mobile-typed --no-video

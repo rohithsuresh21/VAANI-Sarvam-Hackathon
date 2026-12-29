@@ -1,0 +1,222 @@
+{
+  "method": "Illustrative tasks, exact comparison under the new utility function. This measures heuristic objective, not real-world productivity.",
+  "tasks": [
+    {
+      "id": "0",
+      "title": "Submit report",
+      "duration_minutes": 25,
+      "priority_score": 60,
+      "first_step": "Open materials",
+      "clarification": null
+    },
+    {
+      "id": "1",
+      "title": "Study notes",
+      "duration_minutes": 25,
+      "priority_score": 30,
+      "first_step": "Open materials",
+      "clarification": null
+    },
+    {
+      "id": "2",
+      "title": "Email mentor",
+      "duration_minutes": 25,
+      "priority_score": 20,
+      "first_step": "Open materials",
+      "clarification": null
+    }
+  ],
+  "cases": [
+    {
+      "budget": 15,
+      "baseline_greedy": [
+        {
+          "task_id": "0",
+          "minutes": 15
+        }
+      ],
+      "baseline_utility": 7350,
+      "optimized": [
+        {
+          "task_id": "0",
+          "title": "Submit report",
+          "minutes": 5,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "1",
+          "title": "Study notes",
+          "minutes": 5,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "2",
+          "title": "Email mentor",
+          "minutes": 5,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        }
+      ],
+      "optimized_utility": 11200,
+      "optimized_used": 15
+    },
+    {
+      "budget": 20,
+      "baseline_greedy": [
+        {
+          "task_id": "0",
+          "minutes": 20
+        }
+      ],
+      "baseline_utility": 7700,
+      "optimized": [
+        {
+          "task_id": "0",
+          "title": "Submit report",
+          "minutes": 10,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "1",
+          "title": "Study notes",
+          "minutes": 5,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "2",
+          "title": "Email mentor",
+          "minutes": 5,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        }
+      ],
+      "optimized_utility": 12600,
+      "optimized_used": 20
+    },
+    {
+      "budget": 30,
+      "baseline_greedy": [
+        {
+          "task_id": "0",
+          "minutes": 25
+        },
+        {
+          "task_id": "1",
+          "minutes": 5
+        }
+      ],
+      "baseline_utility": 11250,
+      "optimized": [
+        {
+          "task_id": "0",
+          "title": "Submit report",
+          "minutes": 10,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "1",
+          "title": "Study notes",
+          "minutes": 10,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "2",
+          "title": "Email mentor",
+          "minutes": 10,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        }
+      ],
+      "optimized_utility": 14000,
+      "optimized_used": 30
+    },
+    {
+      "budget": 45,
+      "baseline_greedy": [
+        {
+          "task_id": "0",
+          "minutes": 25
+        },
+        {
+          "task_id": "1",
+          "minutes": 20
+        }
+      ],
+      "baseline_utility": 12450,
+      "optimized": [
+        {
+          "task_id": "0",
+          "title": "Submit report",
+          "minutes": 25,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "1",
+          "title": "Study notes",
+          "minutes": 10,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "2",
+          "title": "Email mentor",
+          "minutes": 10,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        }
+      ],
+      "optimized_utility": 15050,
+      "optimized_used": 45
+    },
+    {
+      "budget": 60,
+      "baseline_greedy": [
+        {
+          "task_id": "0",
+          "minutes": 25
+        },
+        {
+          "task_id": "1",
+          "minutes": 25
+        },
+        {
+          "task_id": "2",
+          "minutes": 10
+        }
+      ],
+      "baseline_utility": 15650,
+      "optimized": [
+        {
+          "task_id": "0",
+          "title": "Submit report",
+          "minutes": 25,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "1",
+          "title": "Study notes",
+          "minutes": 25,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        },
+        {
+          "task_id": "2",
+          "title": "Email mentor",
+          "minutes": 10,
+          "first_step": "Open materials",
+          "reason": "Priority and starter-block coverage"
+        }
+      ],
+      "optimized_utility": 15650,
+      "optimized_used": 60
+    }
+  ]
+}

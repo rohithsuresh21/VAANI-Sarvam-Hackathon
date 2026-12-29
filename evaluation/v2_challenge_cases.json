@@ -1,0 +1,16 @@
+[
+ {"id":"challenge01","note":"I promised Mom I'd call the dentist today.","expected":[["call the dentist","2026-12-26"]]},
+ {"id":"challenge02","note":"I need to send the report tomorrow. Actually next week instead.","expected":[["send the report",null]]},
+ {"id":"challenge03","note":"Sir told me to submit my file tomorrow.","expected":[["submit my file","2026-12-27"]]},
+ {"id":"challenge04","note":"I already paid rent and need to pay electricity bill today.","expected":[["pay electricity bill","2026-12-26"]]},
+ {"id":"challenge05","note":"Please remind me to call the mechanic tomorrow.","expected":[["call the mechanic","2026-12-27"]]},
+ {"id":"challenge06","note":"I need to go to the bank today but I don't need to buy milk.","expected":[["go to the bank","2026-12-26"]]},
+ {"id":"challenge07","note":"Rahul said I must submit the notes by Friday.","expected":[["submit the notes",null]]},
+ {"id":"challenge08","note":"I need to submit 2 forms tomorrow. I don't need to submit 1 form.","expected":[["submit 2 forms","2026-12-27"]]},
+ {"id":"challenge09","note":"I need to check the syllabus, but if I get extra time I might call my friend.","expected":[["check the syllabus",null]]},
+ {"id":"challenge10","note":"இந்த வாரம் report submit பண்ணனும். DSA படிப்பேன்.","language":"ta-IN","expected":[["report submit",null],["DSA படிப்பேன்",null]]},
+ {"id":"challenge11","note":"आज सुबह project review करना है. कल test देने जाना है.","language":"hi-IN","expected":[["project review","2026-12-26"],["test देने",null]]},
+ {"id":"challenge12","note":"I wonder if I should submit the form tomorrow.","expected":[]},
+ {"id":"challenge13","note":"Not my problem. My colleague must book the room. I will read the lecture notes.","expected":[["read the lecture notes",null]]},
+ {"id":"challenge14","note":"I will renew the license tomorrow at 9 am.","expected":[["renew the license","2026-12-27"]]}
+]

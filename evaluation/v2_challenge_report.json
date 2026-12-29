@@ -1,0 +1,379 @@
+{
+  "method": "One-to-one case-insensitive evidence-anchor substring matching; due exact on matched anchors. 25 warmed repeats per case; compute only, not HTTP or model latency. Development-authored synthetic text, not held-out real-world accuracy.",
+  "v2": {
+    "summary": {
+      "cases": 14,
+      "expected": 15,
+      "predicted": 15,
+      "matched": 15,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "anchor_precision": 1.0,
+      "anchor_recall": 1.0,
+      "matched_due_exact": "15/15",
+      "empty_case_exact": "1/1",
+      "median_case_compute_ms": 0.1633,
+      "offset_invariant": true
+    },
+    "cases": [
+      {
+        "id": "challenge01",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1658,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge02",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1982,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge03",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1427,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge04",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1608,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge05",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1506,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge06",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1824,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge07",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1529,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge08",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1801,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge09",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1459,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge10",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2717,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge11",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2584,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge12",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0374,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge13",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2172,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge14",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1428,
+        "offset_invariant": true
+      }
+    ]
+  },
+  "baseline": {
+    "summary": {
+      "cases": 14,
+      "expected": 15,
+      "predicted": 10,
+      "matched": 9,
+      "false_positives": 1,
+      "false_negatives": 6,
+      "anchor_precision": 0.9,
+      "anchor_recall": 0.6,
+      "matched_due_exact": "8/9",
+      "empty_case_exact": "0/1",
+      "median_case_compute_ms": 0.022,
+      "offset_invariant": true
+    },
+    "cases": [
+      {
+        "id": "challenge01",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "call the dentist",
+            "2026-12-26"
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0105,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge02",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0257,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge03",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "submit my file",
+            "2026-12-27"
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.01,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge04",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.027,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge05",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "call the mechanic",
+            "2026-12-27"
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0108,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge06",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "go to the bank",
+            "2026-12-26"
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0087,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge07",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0226,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge08",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0211,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge09",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0212,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge10",
+        "expected": 2,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [
+          [
+            "DSA படிப்பேன்",
+            null
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0287,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge11",
+        "expected": 2,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [
+          [
+            "test देने",
+            null
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0294,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge12",
+        "expected": 0,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "I wonder if I should submit the form tomorrow"
+        ],
+        "p50_ms": 0.0236,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge13",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0257,
+        "offset_invariant": true
+      },
+      {
+        "id": "challenge14",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0214,
+        "offset_invariant": true
+      }
+    ]
+  }
+}

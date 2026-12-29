@@ -1,0 +1,164 @@
+{
+  "synthetic_audio": true,
+  "checks": [
+    "live server key configured",
+    "Saaras audio upload HTTP success",
+    "real editable ASR transcript displayed",
+    "live structured task analysis HTTP success",
+    "live pipeline returned at least one draft task",
+    "all returned evidence exact offsets",
+    "Bulbul read-back generated",
+    "browser player contains provider WAV",
+    "explicit review approval stored on device",
+    "all three provider stages visible in request trace"
+  ],
+  "errors": [],
+  "transcription": {
+    "transcript": "Today I need to revise DSA and submit my lab report tomorrow.",
+    "language": "en-IN",
+    "language_probability": 0.999,
+    "trace": {
+      "latency_ms": 5117,
+      "request_id": "20261226_4d1d7d82-565b-486a-a2a5-a4629d601476",
+      "provider": "Sarvam",
+      "source": "live",
+      "model": "saaras:v4",
+      "stage": "speech-to-text"
+    },
+    "source": "live"
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "id": "f051f898f940",
+        "title": "Revise DSA",
+        "evidence": "Today I need to revise DSA",
+        "span": {
+          "start": 0,
+          "end": 26
+        },
+        "deadline_quote": "Today",
+        "due_date": "2026-12-26",
+        "duration_minutes": 60,
+        "urgency": "high",
+        "first_step": "Open the DSA notes and review core concepts",
+        "clarification": null,
+        "priority_score": 64,
+        "status": "needs_review",
+        "origin": "sarvam"
+      },
+      {
+        "id": "9f2fb2964e71",
+        "title": "Submit lab report",
+        "evidence": "submit my lab report tomorrow",
+        "span": {
+          "start": 31,
+          "end": 60
+        },
+        "deadline_quote": "tomorrow",
+        "due_date": "2026-12-27",
+        "duration_minutes": 120,
+        "urgency": "high",
+        "first_step": "Finalise the lab report draft and attach required files",
+        "clarification": null,
+        "priority_score": 50,
+        "status": "needs_review",
+        "origin": "sarvam"
+      }
+    ],
+    "rejected": [],
+    "focus": [
+      {
+        "task_id": "f051f898f940",
+        "title": "Revise DSA",
+        "minutes": 25,
+        "first_step": "Open the DSA notes and review core concepts",
+        "reason": "Priority and starter-block coverage"
+      },
+      {
+        "task_id": "9f2fb2964e71",
+        "title": "Submit lab report",
+        "minutes": 25,
+        "first_step": "Finalise the lab report draft and attach required files",
+        "reason": "Priority and starter-block coverage"
+      }
+    ],
+    "budget_minutes": 60,
+    "proposed_minutes": 50,
+    "verification": {
+      "candidates": 2,
+      "grounded": 2,
+      "rejected": 0
+    },
+    "attribution": {
+      "sarvam_tasks": 2,
+      "rule_tasks": 0
+    },
+    "reply": "Here is a quick draft-review of your tasks: please verify the estimated effort and adjust the minutes if needed, and confirm whether any additional details are required for the lab report submission.",
+    "ledger": [
+      {
+        "id": 0,
+        "start": 0,
+        "end": 26,
+        "text": "Today I need to revise DSA",
+        "disposition": "action",
+        "reason": null,
+        "task_ids": [
+          "f051f898f940"
+        ]
+      },
+      {
+        "id": 1,
+        "start": 31,
+        "end": 60,
+        "text": "submit my lab report tomorrow",
+        "disposition": "action",
+        "reason": null,
+        "task_ids": [
+          "9f2fb2964e71"
+        ]
+      }
+    ],
+    "ledger_summary": {
+      "action": 2,
+      "withheld": 0,
+      "unclassified": 0
+    },
+    "source": "live",
+    "language": "en-IN",
+    "trace": [
+      {
+        "latency_ms": 870,
+        "request_id": "20261226_bc5631bc-109b-42f0-bfaf-ef99be4622cb",
+        "provider": "Sarvam",
+        "source": "live",
+        "model": "sarvam-105b",
+        "stage": "task extraction",
+        "usage": {
+          "prompt_tokens": 352,
+          "completion_tokens": 233,
+          "total_tokens": 585,
+          "prompt_tokens_details": {
+            "cached_tokens": 160
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "strategy": "span"
+      }
+    ],
+    "transcript": "Today I need to revise DSA and submit my lab report tomorrow.",
+    "warning": null,
+    "coalesced": false
+  },
+  "readback_trace": {
+    "latency_ms": 2293,
+    "request_id": "20261226_77cb549c-de19-497f-b311-ef660214a7d6",
+    "provider": "Sarvam",
+    "source": "live",
+    "model": "bulbul:v4-flash",
+    "stage": "text-to-speech"
+  },
+  "passed": 10
+}

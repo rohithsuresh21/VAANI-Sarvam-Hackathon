@@ -1,0 +1,134 @@
+{
+  "participant_type": "SIMULATED_BROWSER_AGENT_NOT_HUMAN",
+  "policy": "visible semantic control selection with deterministic recovery; no human participant",
+  "persona": "voice-first",
+  "goal": "Turn my own mixed-priority note into a 30-minute plan and start a block. Prefer voice; use text if voice is unavailable.",
+  "version": "baseline-v2",
+  "note": "I need to submit my lab report today. I need to revise calculus tomorrow. I might watch a movie.",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "events": [
+    {
+      "at_s": 1.552,
+      "kind": "observe",
+      "action": "Workspace loaded",
+      "detail": "VAANI — Voice to action"
+    },
+    {
+      "at_s": 1.691,
+      "kind": "decide",
+      "action": "Try voice capture",
+      "detail": "Voice is presented as an available enabled button."
+    },
+    {
+      "at_s": 1.872,
+      "kind": "click",
+      "action": "Record a note",
+      "detail": ""
+    },
+    {
+      "at_s": 2.792,
+      "kind": "blocked",
+      "action": "Voice unavailable after click",
+      "detail": "Configure the server API key to enable live recording."
+    },
+    {
+      "at_s": 4.205,
+      "kind": "click",
+      "action": "Editable note",
+      "detail": ""
+    },
+    {
+      "at_s": 5.114,
+      "kind": "type",
+      "action": "Enter original example-free note",
+      "detail": "I need to submit my lab report today. I need to revise calculus tomorrow. I might watch a movie."
+    },
+    {
+      "at_s": 5.627,
+      "kind": "select",
+      "action": "30-minute focus budget",
+      "detail": ""
+    },
+    {
+      "at_s": 5.82,
+      "kind": "click",
+      "action": "Build plan",
+      "detail": ""
+    },
+    {
+      "at_s": 7.517,
+      "kind": "observe",
+      "action": "Review draft and source",
+      "detail": "Confirm 2 actions\n→"
+    },
+    {
+      "at_s": 7.644,
+      "kind": "observe",
+      "action": "Review preselected actions",
+      "detail": "Confirm Submit my lab report today; Confirm Revise calculus tomorrow"
+    },
+    {
+      "at_s": 7.807,
+      "kind": "click",
+      "action": "Confirm actions",
+      "detail": ""
+    },
+    {
+      "at_s": 8.78,
+      "kind": "observe",
+      "action": "Confirmation result",
+      "detail": "2 actions confirmed on this device."
+    },
+    {
+      "at_s": 8.968,
+      "kind": "click",
+      "action": "Start a focus block",
+      "detail": ""
+    },
+    {
+      "at_s": 10.749,
+      "kind": "observe",
+      "action": "Focus session started",
+      "detail": "Timer has enabled Pause."
+    }
+  ],
+  "frictions": [
+    {
+      "type": "enabled_but_unavailable",
+      "control": "Record a note",
+      "observed": "Configure the server API key to enable live recording.",
+      "at_s": 2.792
+    }
+  ],
+  "checks": {
+    "draft_visible": true,
+    "local_provenance_visible": true,
+    "confirmation_visible": true,
+    "timer_started": true,
+    "no_horizontal_overflow": true,
+    "console_clean": true
+  },
+  "network": [
+    {
+      "endpoint": "/status",
+      "status": 200
+    },
+    {
+      "endpoint": "/samples",
+      "status": 200
+    },
+    {
+      "endpoint": "/preview",
+      "status": 200
+    }
+  ],
+  "console_errors": [],
+  "selected_count": 2,
+  "elapsed_wall_s": 11.553,
+  "clicks": 5,
+  "blocked_interactions": 1,
+  "goal_completed": true
+}

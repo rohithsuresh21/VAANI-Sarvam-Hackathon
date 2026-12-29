@@ -1,0 +1,44 @@
+{
+  "browser": "143.0.7499.0",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "screenshot": "desktop-review.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screenshot": "mobile-review.png"
+    }
+  ],
+  "checks": [
+    "keyless status is explicit",
+    "fixture provenance",
+    "fixture rendered three actions",
+    "three evidence ledger rows",
+    "hypothetical source withheld",
+    "desktop no horizontal overflow",
+    "task-to-source reference focuses ledger",
+    "source-to-task reference focuses action",
+    "selection replans across two eligible actions",
+    "budget update respected",
+    "explicit approval persists actions",
+    "confirmed focus timer starts",
+    "timer reset",
+    "export contains selected IDs and evidence ledger",
+    "confirmed actions survive reload",
+    "approved focus plan survives reload",
+    "completion and clear",
+    "arbitrary typed note local mode",
+    "local note extracted two tasks",
+    "local note preserves withheld span",
+    "390px mobile no horizontal overflow",
+    "320px mobile no horizontal overflow",
+    "ambiguous Hindi deadline visibly flagged",
+    "ambiguous action not preselected",
+    "no browser console errors or uncaught exceptions"
+  ],
+  "console_errors": [],
+  "passed": 25
+}

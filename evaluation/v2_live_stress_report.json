@@ -1,0 +1,1436 @@
+{
+  "method": "Synthetic authored stress cases; one-to-one case-insensitive source anchor matching; date exactness per matched anchor. Sarvam+rules live pipeline, not accuracy on natural speech.",
+  "summary": {
+    "cases": 12,
+    "http_success": 12,
+    "expected_anchors": 13,
+    "matched_anchors": 12,
+    "unexpected_anchors": 3,
+    "matched_by_sarvam": 11,
+    "matched_by_rules": 1,
+    "matched_due_exact": 10,
+    "median_http_ms": 708,
+    "all_successful_offsets_exact": true
+  },
+  "results": [
+    {
+      "id": "stress01",
+      "status": "ok",
+      "expected": 1,
+      "matches": [
+        {
+          "anchor": "reschedule the appointment",
+          "origin": "sarvam",
+          "due_exact": true
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "latency_ms": 707,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "c99b32396851",
+            "title": "Reschedule appointment",
+            "evidence": "Remember to reschedule the appointment before the weekend",
+            "span": {
+              "start": 0,
+              "end": 57
+            },
+            "deadline_quote": "before the weekend",
+            "due_date": null,
+            "duration_minutes": 30,
+            "urgency": "high",
+            "first_step": "Identify the current appointment details and contact the relevant party to propose new times.",
+            "clarification": "Which appointment needs to be rescheduled and who should be contacted?",
+            "priority_score": 23,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [],
+        "focus": [],
+        "budget_minutes": 60,
+        "proposed_minutes": 0,
+        "verification": {
+          "candidates": 1,
+          "grounded": 1,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 1,
+          "rule_tasks": 0
+        },
+        "reply": "Please review this draft and let me know if any details need to be adjusted.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 57,
+            "text": "Remember to reschedule the appointment before the weekend",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "c99b32396851"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 1,
+          "withheld": 0,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 699,
+            "request_id": "20261226_f3d3223d-327c-4871-98c5-6aadcce0bfa0",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 345,
+              "completion_tokens": 142,
+              "total_tokens": 487,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "Remember to reschedule the appointment before the weekend.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress02",
+      "status": "ok",
+      "expected": 1,
+      "matches": [
+        {
+          "anchor": "finish my scholarship application",
+          "origin": "sarvam",
+          "due_exact": true
+        }
+      ],
+      "missing": [],
+      "unexpected": [
+        {
+          "evidence": "I would like to finish my scholarship application by Monday",
+          "origin": "sarvam"
+        }
+      ],
+      "latency_ms": 725,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "cc84d64607a1",
+            "title": "Complete scholarship application",
+            "evidence": "I would like to finish my scholarship application by Monday",
+            "span": {
+              "start": 0,
+              "end": 59
+            },
+            "deadline_quote": "Monday",
+            "due_date": null,
+            "duration_minutes": 105,
+            "urgency": "high",
+            "first_step": "Gather required documents and draft the application",
+            "clarification": "The source quote overlaps another task. Confirm which deadline belongs to this action.",
+            "priority_score": 10,
+            "status": "needs_review",
+            "origin": "sarvam"
+          },
+          {
+            "id": "371e461f9f0e",
+            "title": "Review and submit scholarship application",
+            "evidence": "I would like to finish my scholarship application by Monday",
+            "span": {
+              "start": 0,
+              "end": 59
+            },
+            "deadline_quote": "Monday",
+            "due_date": null,
+            "duration_minutes": 75,
+            "urgency": "high",
+            "first_step": "Finalise all sections and check for errors",
+            "clarification": "The source quote overlaps another task. Confirm which deadline belongs to this action.",
+            "priority_score": 10,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [],
+        "focus": [],
+        "budget_minutes": 60,
+        "proposed_minutes": 0,
+        "verification": {
+          "candidates": 2,
+          "grounded": 2,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 2,
+          "rule_tasks": 0
+        },
+        "reply": "Please review this draft of your tasks and let me know if any adjustments are needed.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 59,
+            "text": "I would like to finish my scholarship application by Monday",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "cc84d64607a1",
+              "371e461f9f0e"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 1,
+          "withheld": 0,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 714,
+            "request_id": "20261226_45dd15dc-d3d8-486e-ae1d-dc0fedf26f95",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 347,
+              "completion_tokens": 162,
+              "total_tokens": 509,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I would like to finish my scholarship application by Monday.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress03",
+      "status": "ok",
+      "expected": 1,
+      "matches": [],
+      "missing": [
+        [
+          "check whether",
+          null
+        ]
+      ],
+      "unexpected": [],
+      "latency_ms": 631,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [],
+        "rejected": [
+          {
+            "title": "Verify assignment submission status",
+            "reason": "Source withheld: completed.",
+            "span": {
+              "start": 0,
+              "end": 58
+            }
+          }
+        ],
+        "focus": [],
+        "budget_minutes": 60,
+        "proposed_minutes": 0,
+        "verification": {
+          "candidates": 1,
+          "grounded": 0,
+          "rejected": 1
+        },
+        "attribution": {
+          "sarvam_tasks": 0,
+          "rule_tasks": 0
+        },
+        "reply": "Please review this task draft for accuracy and completeness. Let me know if any adjustments are needed.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 58,
+            "text": "I need to check whether I already submitted the assignment",
+            "disposition": "withheld",
+            "reason": "completed",
+            "task_ids": []
+          }
+        ],
+        "ledger_summary": {
+          "action": 0,
+          "withheld": 1,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 628,
+            "request_id": "20261226_cb57b5e7-379a-46b1-bc55-afe44d08c1b9",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 347,
+              "completion_tokens": 96,
+              "total_tokens": 443,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I need to check whether I already submitted the assignment.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress04",
+      "status": "ok",
+      "expected": 0,
+      "matches": [],
+      "missing": [],
+      "unexpected": [],
+      "latency_ms": 710,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [],
+        "rejected": [
+          {
+            "title": "Confirm parcel address before dispatch",
+            "reason": "Source withheld: withdrawn.",
+            "span": {
+              "start": 0,
+              "end": 57
+            }
+          }
+        ],
+        "focus": [],
+        "budget_minutes": 60,
+        "proposed_minutes": 0,
+        "verification": {
+          "candidates": 1,
+          "grounded": 0,
+          "rejected": 1
+        },
+        "attribution": {
+          "sarvam_tasks": 0,
+          "rule_tasks": 0
+        },
+        "reply": "Please review this task draft for accuracy and completeness before finalising.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 57,
+            "text": "I must not send the parcel until the address is confirmed",
+            "disposition": "withheld",
+            "reason": "withdrawn",
+            "task_ids": []
+          }
+        ],
+        "ledger_summary": {
+          "action": 0,
+          "withheld": 1,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 708,
+            "request_id": "20261226_92ea916e-10b0-4d34-8490-7f8922a95591",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 348,
+              "completion_tokens": 133,
+              "total_tokens": 481,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I must not send the parcel until the address is confirmed.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress05",
+      "status": "ok",
+      "expected": 1,
+      "matches": [
+        {
+          "anchor": "email Anu",
+          "origin": "sarvam",
+          "due_exact": false
+        }
+      ],
+      "missing": [],
+      "unexpected": [
+        {
+          "evidence": "make that tomorrow",
+          "origin": "sarvam"
+        }
+      ],
+      "latency_ms": 679,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "fd386fc6b17e",
+            "title": "Email Anu",
+            "evidence": "I need to email Anu today",
+            "span": {
+              "start": 0,
+              "end": 25
+            },
+            "deadline_quote": "today",
+            "due_date": "2026-12-26",
+            "duration_minutes": 15,
+            "urgency": "high",
+            "first_step": "Draft the email content",
+            "clarification": null,
+            "priority_score": 73,
+            "status": "needs_review",
+            "origin": "sarvam"
+          },
+          {
+            "id": "a1f49f0eda47",
+            "title": "Email Anu",
+            "evidence": "make that tomorrow",
+            "span": {
+              "start": 37,
+              "end": 55
+            },
+            "deadline_quote": "tomorrow",
+            "due_date": "2026-12-27",
+            "duration_minutes": 15,
+            "urgency": "high",
+            "first_step": "Draft the email content",
+            "clarification": null,
+            "priority_score": 62,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [],
+        "focus": [
+          {
+            "task_id": "fd386fc6b17e",
+            "title": "Email Anu",
+            "minutes": 15,
+            "first_step": "Draft the email content",
+            "reason": "Priority and starter-block coverage"
+          },
+          {
+            "task_id": "a1f49f0eda47",
+            "title": "Email Anu",
+            "minutes": 15,
+            "first_step": "Draft the email content",
+            "reason": "Priority and starter-block coverage"
+          }
+        ],
+        "budget_minutes": 60,
+        "proposed_minutes": 30,
+        "verification": {
+          "candidates": 2,
+          "grounded": 2,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 2,
+          "rule_tasks": 0
+        },
+        "reply": "Please review the draft for clarity, tone, and completeness before sending.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 25,
+            "text": "I need to email Anu today",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "fd386fc6b17e"
+            ]
+          },
+          {
+            "id": 1,
+            "start": 27,
+            "end": 35,
+            "text": "Actually",
+            "disposition": "unclassified",
+            "reason": null,
+            "task_ids": []
+          },
+          {
+            "id": 2,
+            "start": 37,
+            "end": 55,
+            "text": "make that tomorrow",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "a1f49f0eda47"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 2,
+          "withheld": 0,
+          "unclassified": 1
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 674,
+            "request_id": "20261226_430bee2b-a66e-4844-8178-460ef73a5f3c",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 146,
+              "total_tokens": 501,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I need to email Anu today. Actually, make that tomorrow.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress06",
+      "status": "ok",
+      "expected": 2,
+      "matches": [
+        {
+          "anchor": "buy bread",
+          "origin": "sarvam",
+          "due_exact": true
+        },
+        {
+          "anchor": "send the invoice",
+          "origin": "sarvam",
+          "due_exact": true
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "latency_ms": 693,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "3902ba8de0ac",
+            "title": "Buy bread for brother",
+            "evidence": "I need to buy bread for my brother",
+            "span": {
+              "start": 0,
+              "end": 34
+            },
+            "deadline_quote": "",
+            "due_date": null,
+            "duration_minutes": 5,
+            "urgency": "normal",
+            "first_step": "Identify a nearby bakery or grocery store",
+            "clarification": null,
+            "priority_score": 27,
+            "status": "needs_review",
+            "origin": "sarvam"
+          },
+          {
+            "id": "5483cfc7e2ce",
+            "title": "Send invoice at 4 pm",
+            "evidence": "send the invoice at 4 pm",
+            "span": {
+              "start": 39,
+              "end": 63
+            },
+            "deadline_quote": "4 pm",
+            "due_date": null,
+            "duration_minutes": 15,
+            "urgency": "high",
+            "first_step": "Prepare the invoice document",
+            "clarification": "Confirm the intended deadline or missing details.",
+            "priority_score": 26,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [],
+        "focus": [
+          {
+            "task_id": "3902ba8de0ac",
+            "title": "Buy bread for brother",
+            "minutes": 5,
+            "first_step": "Identify a nearby bakery or grocery store",
+            "reason": "Priority and starter-block coverage"
+          }
+        ],
+        "budget_minutes": 60,
+        "proposed_minutes": 5,
+        "verification": {
+          "candidates": 2,
+          "grounded": 2,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 2,
+          "rule_tasks": 0
+        },
+        "reply": "Please review this draft: I need to buy bread for my brother and send the invoice at 4 pm. Let me know if you think any details need clarification.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 34,
+            "text": "I need to buy bread for my brother",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "3902ba8de0ac"
+            ]
+          },
+          {
+            "id": 1,
+            "start": 39,
+            "end": 63,
+            "text": "send the invoice at 4 pm",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "5483cfc7e2ce"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 2,
+          "withheld": 0,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 690,
+            "request_id": "20261226_58047c2d-bebb-4984-928c-8dcc78aabaf5",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 356,
+              "completion_tokens": 171,
+              "total_tokens": 527,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I need to buy bread for my brother and send the invoice at 4 pm.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress07",
+      "status": "ok",
+      "expected": 2,
+      "matches": [
+        {
+          "anchor": "லைப்ரரி போகணும்",
+          "origin": "sarvam",
+          "due_exact": true
+        },
+        {
+          "anchor": "assignment முடிக்கணும்",
+          "origin": "sarvam",
+          "due_exact": true
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "latency_ms": 806,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "a7881d95167e",
+            "title": "லைப்ரரி போகணும்",
+            "evidence": "நாளை லைப்ரரி போகணும்",
+            "span": {
+              "start": 35,
+              "end": 55
+            },
+            "deadline_quote": "நாளை",
+            "due_date": "2026-12-27",
+            "duration_minutes": 60,
+            "urgency": "normal",
+            "first_step": "லைப்ரரி நேரம் மற்றும் தேவையான புத்தகங்களை சரிபார்",
+            "clarification": null,
+            "priority_score": 40,
+            "status": "needs_review",
+            "origin": "sarvam"
+          },
+          {
+            "id": "97e7e219bb26",
+            "title": "assignment முடிக்கணும்",
+            "evidence": "இந்த வாரம் assignment முடிக்கணும்",
+            "span": {
+              "start": 0,
+              "end": 33
+            },
+            "deadline_quote": "இந்த வாரம்",
+            "due_date": null,
+            "duration_minutes": 120,
+            "urgency": "high",
+            "first_step": "assignment-ஐ outline-ஆக பிரித்து எழுது",
+            "clarification": "Confirm the intended deadline or missing details.",
+            "priority_score": 14,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [],
+        "focus": [
+          {
+            "task_id": "a7881d95167e",
+            "title": "லைப்ரரி போகணும்",
+            "minutes": 25,
+            "first_step": "லைப்ரரி நேரம் மற்றும் தேவையான புத்தகங்களை சரிபார்",
+            "reason": "Priority and starter-block coverage"
+          }
+        ],
+        "budget_minutes": 60,
+        "proposed_minutes": 25,
+        "verification": {
+          "candidates": 2,
+          "grounded": 2,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 2,
+          "rule_tasks": 0
+        },
+        "reply": "இந்த பணிகளை மதிப்பாய்வு செய்து, தேவையான மாற்றங்களைச் செய்யவும்.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 33,
+            "text": "இந்த வாரம் assignment முடிக்கணும்",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "97e7e219bb26"
+            ]
+          },
+          {
+            "id": 1,
+            "start": 35,
+            "end": 55,
+            "text": "நாளை லைப்ரரி போகணும்",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "a7881d95167e"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 2,
+          "withheld": 0,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "ta-IN",
+        "trace": [
+          {
+            "latency_ms": 802,
+            "request_id": "20261226_4dee26a8-fe48-48c5-b048-922ab7ce3b82",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 353,
+              "completion_tokens": 217,
+              "total_tokens": 570,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "இந்த வாரம் assignment முடிக்கணும். நாளை லைப்ரரி போகணும்.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress08",
+      "status": "ok",
+      "expected": 1,
+      "matches": [
+        {
+          "anchor": "दवा लेनी",
+          "origin": "sarvam",
+          "due_exact": true
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "latency_ms": 1112,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "8c1da0d9e7d8",
+            "title": "Take medicine",
+            "evidence": "मुझे आज दवा लेनी है",
+            "span": {
+              "start": 0,
+              "end": 19
+            },
+            "deadline_quote": "आज",
+            "due_date": "2026-12-26",
+            "duration_minutes": 5,
+            "urgency": "high",
+            "first_step": "Locate and consume the prescribed medicine",
+            "clarification": null,
+            "priority_score": 75,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [],
+        "focus": [
+          {
+            "task_id": "8c1da0d9e7d8",
+            "title": "Take medicine",
+            "minutes": 5,
+            "first_step": "Locate and consume the prescribed medicine",
+            "reason": "Priority and starter-block coverage"
+          }
+        ],
+        "budget_minutes": 60,
+        "proposed_minutes": 5,
+        "verification": {
+          "candidates": 1,
+          "grounded": 1,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 1,
+          "rule_tasks": 0
+        },
+        "reply": "कृपया समीक्षा करें।",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 19,
+            "text": "मुझे आज दवा लेनी है",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "8c1da0d9e7d8"
+            ]
+          },
+          {
+            "id": 1,
+            "start": 21,
+            "end": 44,
+            "text": "पर meeting नहीं करनी है",
+            "disposition": "withheld",
+            "reason": "withdrawn",
+            "task_ids": []
+          }
+        ],
+        "ledger_summary": {
+          "action": 1,
+          "withheld": 1,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "hi-IN",
+        "trace": [
+          {
+            "latency_ms": 580,
+            "request_id": "20261226_52537219-b3ce-4847-8da8-18b2cfb0c311",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 116,
+              "total_tokens": 467,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          },
+          {
+            "latency_ms": 528,
+            "request_id": "20261226_a6e72706-7d8e-4b68-bb35-4452d1cc2850",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 190,
+              "completion_tokens": 82,
+              "total_tokens": 272,
+              "prompt_tokens_details": {
+                "cached_tokens": 160
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "quote"
+          }
+        ],
+        "transcript": "मुझे आज दवा लेनी है, पर meeting नहीं करनी है.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress09",
+      "status": "ok",
+      "expected": 1,
+      "matches": [
+        {
+          "anchor": "review today's lecture notes",
+          "origin": "rules",
+          "due_exact": false
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "latency_ms": 429,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "7c27073847ee",
+            "title": "Review today's lecture notes tomorrow",
+            "evidence": "I need to review today's lecture notes tomorrow",
+            "span": {
+              "start": 0,
+              "end": 47
+            },
+            "deadline_quote": "today",
+            "due_date": null,
+            "duration_minutes": 15,
+            "urgency": "normal",
+            "first_step": "Set a 15-minute starter block and open the materials you need.",
+            "clarification": "More than one deadline appears in this source span; please confirm.",
+            "priority_score": 13,
+            "status": "needs_review",
+            "origin": "rules"
+          }
+        ],
+        "rejected": [],
+        "focus": [],
+        "budget_minutes": 60,
+        "proposed_minutes": 0,
+        "verification": {
+          "candidates": 0,
+          "grounded": 1,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 0,
+          "rule_tasks": 1
+        },
+        "reply": "Review these source-grounded draft actions and choose a small first step.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 47,
+            "text": "I need to review today's lecture notes tomorrow",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "7c27073847ee"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 1,
+          "withheld": 0,
+          "unclassified": 0
+        },
+        "source": "rules",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 426,
+            "request_id": "20261226_12b09d3c-ce93-4c37-a7fe-3fe5609d5778",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 347,
+              "completion_tokens": 34,
+              "total_tokens": 381,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I need to review today's lecture notes tomorrow.",
+        "warning": "Explicit commitment rules recovered spans that the model did not extract. These are review-only starter suggestions.",
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress10",
+      "status": "ok",
+      "expected": 0,
+      "matches": [],
+      "missing": [],
+      "unexpected": [
+        {
+          "evidence": "I may need to renew my ID if it expires",
+          "origin": "sarvam"
+        }
+      ],
+      "latency_ms": 531,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "8154eff09944",
+            "title": "Renew ID",
+            "evidence": "I may need to renew my ID if it expires",
+            "span": {
+              "start": 0,
+              "end": 39
+            },
+            "deadline_quote": "",
+            "due_date": null,
+            "duration_minutes": 30,
+            "urgency": "low",
+            "first_step": "Check current ID expiry date",
+            "clarification": "When does the ID expire?",
+            "priority_score": -1,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [],
+        "focus": [],
+        "budget_minutes": 60,
+        "proposed_minutes": 0,
+        "verification": {
+          "candidates": 1,
+          "grounded": 1,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 1,
+          "rule_tasks": 0
+        },
+        "reply": "Please review this task draft for accuracy and completeness.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 39,
+            "text": "I may need to renew my ID if it expires",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "8154eff09944"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 1,
+          "withheld": 0,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 528,
+            "request_id": "20261226_23be040d-e554-4157-a705-ef8394b3f276",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 347,
+              "completion_tokens": 85,
+              "total_tokens": 432,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I may need to renew my ID if it expires.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress11",
+      "status": "ok",
+      "expected": 1,
+      "matches": [
+        {
+          "anchor": "call my landlord",
+          "origin": "sarvam",
+          "due_exact": true
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "latency_ms": 773,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "ad185cd2da0c",
+            "title": "Call landlord",
+            "evidence": "I will call my landlord",
+            "span": {
+              "start": 50,
+              "end": 73
+            },
+            "deadline_quote": "",
+            "due_date": null,
+            "duration_minutes": 15,
+            "urgency": "normal",
+            "first_step": "Find landlord's contact number",
+            "clarification": null,
+            "priority_score": 25,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [
+          {
+            "title": "Pay rent",
+            "reason": "Source withheld: superseded.",
+            "span": {
+              "start": 0,
+              "end": 18
+            }
+          }
+        ],
+        "focus": [
+          {
+            "task_id": "ad185cd2da0c",
+            "title": "Call landlord",
+            "minutes": 15,
+            "first_step": "Find landlord's contact number",
+            "reason": "Priority and starter-block coverage"
+          }
+        ],
+        "budget_minutes": 60,
+        "proposed_minutes": 15,
+        "verification": {
+          "candidates": 2,
+          "grounded": 1,
+          "rejected": 1
+        },
+        "attribution": {
+          "sarvam_tasks": 1,
+          "rule_tasks": 0
+        },
+        "reply": "Please review this task draft for accuracy and completeness before finalizing.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 18,
+            "text": "I need to pay rent",
+            "disposition": "withheld",
+            "reason": "superseded by source 2",
+            "task_ids": []
+          },
+          {
+            "id": 1,
+            "start": 20,
+            "end": 48,
+            "text": "I no longer need to pay rent",
+            "disposition": "withheld",
+            "reason": "withdrawn",
+            "task_ids": []
+          },
+          {
+            "id": 2,
+            "start": 50,
+            "end": 73,
+            "text": "I will call my landlord",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "ad185cd2da0c"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 1,
+          "withheld": 2,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 769,
+            "request_id": "20261226_de7851fc-c82d-4e7f-9ec9-449c56a4ccb4",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 362,
+              "completion_tokens": 201,
+              "total_tokens": 563,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I need to pay rent. I no longer need to pay rent. I will call my landlord.",
+        "warning": null,
+        "coalesced": false
+      }
+    },
+    {
+      "id": "stress12",
+      "status": "ok",
+      "expected": 2,
+      "matches": [
+        {
+          "anchor": "revise DSA",
+          "origin": "sarvam",
+          "due_exact": true
+        },
+        {
+          "anchor": "revise DSA",
+          "origin": "sarvam",
+          "due_exact": true
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "latency_ms": 744,
+      "offset_invariant": true,
+      "result": {
+        "tasks": [
+          {
+            "id": "f07374fad3b8",
+            "title": "Revise DSA",
+            "evidence": "I need to revise DSA today",
+            "span": {
+              "start": 0,
+              "end": 26
+            },
+            "deadline_quote": "today",
+            "due_date": "2026-12-26",
+            "duration_minutes": 60,
+            "urgency": "high",
+            "first_step": "Open your notes and review one core topic",
+            "clarification": null,
+            "priority_score": 64,
+            "status": "needs_review",
+            "origin": "sarvam"
+          },
+          {
+            "id": "83653a122df3",
+            "title": "Revise DSA",
+            "evidence": "I need to revise DSA tomorrow",
+            "span": {
+              "start": 28,
+              "end": 57
+            },
+            "deadline_quote": "tomorrow",
+            "due_date": "2026-12-27",
+            "duration_minutes": 60,
+            "urgency": "normal",
+            "first_step": "Open your notes and review one core topic",
+            "clarification": null,
+            "priority_score": 40,
+            "status": "needs_review",
+            "origin": "sarvam"
+          }
+        ],
+        "rejected": [],
+        "focus": [
+          {
+            "task_id": "f07374fad3b8",
+            "title": "Revise DSA",
+            "minutes": 25,
+            "first_step": "Open your notes and review one core topic",
+            "reason": "Priority and starter-block coverage"
+          },
+          {
+            "task_id": "83653a122df3",
+            "title": "Revise DSA",
+            "minutes": 25,
+            "first_step": "Open your notes and review one core topic",
+            "reason": "Priority and starter-block coverage"
+          }
+        ],
+        "budget_minutes": 60,
+        "proposed_minutes": 50,
+        "verification": {
+          "candidates": 2,
+          "grounded": 2,
+          "rejected": 0
+        },
+        "attribution": {
+          "sarvam_tasks": 2,
+          "rule_tasks": 0
+        },
+        "reply": "Here's a draft review of your tasks. Please confirm if the estimated effort and deadlines align with your current schedule.",
+        "ledger": [
+          {
+            "id": 0,
+            "start": 0,
+            "end": 26,
+            "text": "I need to revise DSA today",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "f07374fad3b8"
+            ]
+          },
+          {
+            "id": 1,
+            "start": 28,
+            "end": 57,
+            "text": "I need to revise DSA tomorrow",
+            "disposition": "action",
+            "reason": null,
+            "task_ids": [
+              "83653a122df3"
+            ]
+          }
+        ],
+        "ledger_summary": {
+          "action": 2,
+          "withheld": 0,
+          "unclassified": 0
+        },
+        "source": "live",
+        "language": "en-IN",
+        "trace": [
+          {
+            "latency_ms": 741,
+            "request_id": "20261226_40a65390-3e47-475e-b084-e06acde73212",
+            "provider": "Sarvam",
+            "source": "live",
+            "model": "sarvam-105b",
+            "stage": "task extraction",
+            "usage": {
+              "prompt_tokens": 353,
+              "completion_tokens": 213,
+              "total_tokens": 566,
+              "prompt_tokens_details": {
+                "cached_tokens": 288
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "strategy": "span"
+          }
+        ],
+        "transcript": "I need to revise DSA today. I need to revise DSA tomorrow.",
+        "warning": null,
+        "coalesced": false
+      }
+    }
+  ]
+}

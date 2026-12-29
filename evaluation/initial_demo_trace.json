@@ -1,0 +1,119 @@
+{
+  "input": "I need to revise DSA today. Submit lab report tomorrow.",
+  "synthetic_audio": true,
+  "tts": {
+    "latency_ms": 4061,
+    "request_id": "20261226_51a5041b-8886-45cb-8428-a0c628f0e949",
+    "provider": "Sarvam",
+    "source": "live",
+    "model": "bulbul:v4-flash",
+    "stage": "text-to-speech"
+  },
+  "transcript": {
+    "transcript": "I need to revise TSA today, submit lab report tomorrow.",
+    "language": "en-IN",
+    "language_probability": 1,
+    "trace": {
+      "latency_ms": 779,
+      "request_id": "20261226_ae7d193e-9817-400e-b8a6-238252b4f73c",
+      "provider": "Sarvam",
+      "source": "live",
+      "model": "saaras:v4",
+      "stage": "speech-to-text"
+    },
+    "source": "live"
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "id": "1b417b615ac4",
+        "title": "Revise TSA",
+        "evidence": "I need to revise TSA today",
+        "span": {
+          "start": 0,
+          "end": 26
+        },
+        "deadline_quote": "today",
+        "due_date": "2026-12-26",
+        "duration_minutes": 60,
+        "urgency": "high",
+        "first_step": "Open the TSA document and review the latest feedback",
+        "clarification": null,
+        "priority_score": 64,
+        "status": "needs_review",
+        "origin": "sarvam"
+      },
+      {
+        "id": "fd33dc395ddc",
+        "title": "Submit lab report",
+        "evidence": "submit lab report tomorrow",
+        "span": {
+          "start": 28,
+          "end": 54
+        },
+        "deadline_quote": "tomorrow",
+        "due_date": "2026-12-27",
+        "duration_minutes": 45,
+        "urgency": "high",
+        "first_step": "Gather all required data and sections for the lab report",
+        "clarification": null,
+        "priority_score": 56,
+        "status": "needs_review",
+        "origin": "sarvam"
+      }
+    ],
+    "rejected": [],
+    "focus": [
+      {
+        "task_id": "1b417b615ac4",
+        "title": "Revise TSA",
+        "minutes": 25,
+        "first_step": "Open the TSA document and review the latest feedback"
+      },
+      {
+        "task_id": "fd33dc395ddc",
+        "title": "Submit lab report",
+        "minutes": 25,
+        "first_step": "Gather all required data and sections for the lab report"
+      }
+    ],
+    "budget_minutes": 60,
+    "proposed_minutes": 50,
+    "verification": {
+      "candidates": 2,
+      "grounded": 2,
+      "rejected": 0
+    },
+    "attribution": {
+      "sarvam_tasks": 2,
+      "rule_tasks": 0
+    },
+    "reply": "Please review this draft of your tasks and let me know if any adjustments are needed.",
+    "source": "live",
+    "language": "en-IN",
+    "trace": [
+      {
+        "latency_ms": 746,
+        "request_id": "20261226_b1f95cd4-b95c-4a58-804d-78e13999af0b",
+        "provider": "Sarvam",
+        "source": "live",
+        "model": "sarvam-105b",
+        "stage": "task extraction",
+        "usage": {
+          "prompt_tokens": 328,
+          "completion_tokens": 161,
+          "total_tokens": 489,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "strategy": "span"
+      }
+    ],
+    "transcript": "I need to revise TSA today, submit lab report tomorrow.",
+    "warning": null
+  }
+}

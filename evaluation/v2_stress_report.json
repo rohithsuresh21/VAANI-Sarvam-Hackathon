@@ -1,0 +1,367 @@
+{
+  "method": "One-to-one case-insensitive evidence-anchor substring matching; due exact on matched anchors. 25 warmed repeats per case; compute only, not HTTP or model latency. Development-authored synthetic text, not held-out real-world accuracy.",
+  "v2": {
+    "summary": {
+      "cases": 12,
+      "expected": 13,
+      "predicted": 8,
+      "matched": 7,
+      "false_positives": 1,
+      "false_negatives": 6,
+      "anchor_precision": 0.875,
+      "anchor_recall": 0.5385,
+      "matched_due_exact": "5/7",
+      "empty_case_exact": "1/2",
+      "median_case_compute_ms": 0.16,
+      "offset_invariant": true
+    },
+    "cases": [
+      {
+        "id": "stress01",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "reschedule the appointment",
+            null
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.1081,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress02",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "finish my scholarship application",
+            null
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.1487,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress03",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "check whether",
+            null
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.098,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress04",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0701,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress05",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1697,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress06",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2454,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress07",
+        "expected": 2,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "assignment முடிக்கணும்",
+            null
+          ],
+          [
+            "லைப்ரரி போகணும்",
+            "2026-12-27"
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.188,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress08",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "दवा लेनी",
+            "2026-12-26"
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.1221,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress09",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1503,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress10",
+        "expected": 0,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "I may need to renew my ID if it expires"
+        ],
+        "p50_ms": 0.1736,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress11",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1883,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress12",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2124,
+        "offset_invariant": true
+      }
+    ]
+  },
+  "baseline": {
+    "summary": {
+      "cases": 12,
+      "expected": 13,
+      "predicted": 13,
+      "matched": 8,
+      "false_positives": 5,
+      "false_negatives": 5,
+      "anchor_precision": 0.6154,
+      "anchor_recall": 0.6154,
+      "matched_due_exact": "6/8",
+      "empty_case_exact": "0/2",
+      "median_case_compute_ms": 0.0241,
+      "offset_invariant": true
+    },
+    "cases": [
+      {
+        "id": "stress01",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "reschedule the appointment",
+            null
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0122,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress02",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "finish my scholarship application",
+            null
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0125,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress03",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0273,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress04",
+        "expected": 0,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "I must not send the parcel until the address is confirmed"
+        ],
+        "p50_ms": 0.025,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress05",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0231,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress06",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0364,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress07",
+        "expected": 2,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "assignment முடிக்கணும்",
+            null
+          ],
+          [
+            "லைப்ரரி போகணும்",
+            "2026-12-27"
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0166,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress08",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "दवा लेनी",
+            "2026-12-26"
+          ]
+        ],
+        "extra": [
+          "पर meeting नहीं करनी है"
+        ],
+        "p50_ms": 0.0254,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress09",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0221,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress10",
+        "expected": 0,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "I may need to renew my ID if it expires"
+        ],
+        "p50_ms": 0.0219,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress11",
+        "expected": 1,
+        "predicted": 3,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [
+          "I need to pay rent",
+          "I no longer need to pay rent"
+        ],
+        "p50_ms": 0.046,
+        "offset_invariant": true
+      },
+      {
+        "id": "stress12",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0345,
+        "offset_invariant": true
+      }
+    ]
+  }
+}

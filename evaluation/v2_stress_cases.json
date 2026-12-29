@@ -1,0 +1,14 @@
+[
+  {"id":"stress01","note":"Remember to reschedule the appointment before the weekend.","expected":[["reschedule the appointment",null]]},
+  {"id":"stress02","note":"I would like to finish my scholarship application by Monday.","expected":[["finish my scholarship application",null]]},
+  {"id":"stress03","note":"I need to check whether I already submitted the assignment.","expected":[["check whether",null]]},
+  {"id":"stress04","note":"I must not send the parcel until the address is confirmed.","expected":[]},
+  {"id":"stress05","note":"I need to email Anu today. Actually, make that tomorrow.","expected":[["email Anu",null]]},
+  {"id":"stress06","note":"I need to buy bread for my brother and send the invoice at 4 pm.","expected":[["buy bread",null],["send the invoice",null]]},
+  {"id":"stress07","note":"இந்த வாரம் assignment முடிக்கணும். நாளை லைப்ரரி போகணும்.","language":"ta-IN","expected":[["assignment முடிக்கணும்",null],["லைப்ரரி போகணும்","2026-12-27"]]},
+  {"id":"stress08","note":"मुझे आज दवा लेनी है, पर meeting नहीं करनी है.","language":"hi-IN","expected":[["दवा लेनी","2026-12-26"]]},
+  {"id":"stress09","note":"I need to review today's lecture notes tomorrow.","expected":[["review today's lecture notes","2026-12-27"]]},
+  {"id":"stress10","note":"I may need to renew my ID if it expires.","expected":[]},
+  {"id":"stress11","note":"I need to pay rent. I no longer need to pay rent. I will call my landlord.","expected":[["call my landlord",null]]},
+  {"id":"stress12","note":"I need to revise DSA today. I need to revise DSA tomorrow.","expected":[["revise DSA","2026-12-26"],["revise DSA","2026-12-27"]]}
+]

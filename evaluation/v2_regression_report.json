@@ -1,0 +1,974 @@
+{
+  "method": "One-to-one case-insensitive evidence-anchor substring matching; due exact on matched anchors. 25 warmed repeats per case; compute only, not HTTP or model latency. Development-authored synthetic text, not held-out real-world accuracy.",
+  "v2": {
+    "summary": {
+      "cases": 41,
+      "expected": 44,
+      "predicted": 44,
+      "matched": 44,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "anchor_precision": 1.0,
+      "anchor_recall": 1.0,
+      "matched_due_exact": "44/44",
+      "empty_case_exact": "7/7",
+      "median_case_compute_ms": 0.1405,
+      "offset_invariant": true
+    },
+    "cases": [
+      {
+        "id": "en01",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3,
+        "due_correct": 3,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.3468,
+        "offset_invariant": true
+      },
+      {
+        "id": "en02",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2117,
+        "offset_invariant": true
+      },
+      {
+        "id": "en03",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1195,
+        "offset_invariant": true
+      },
+      {
+        "id": "en04",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1244,
+        "offset_invariant": true
+      },
+      {
+        "id": "en05",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1189,
+        "offset_invariant": true
+      },
+      {
+        "id": "en06",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1166,
+        "offset_invariant": true
+      },
+      {
+        "id": "en07",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1507,
+        "offset_invariant": true
+      },
+      {
+        "id": "en08",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1072,
+        "offset_invariant": true
+      },
+      {
+        "id": "en09",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1405,
+        "offset_invariant": true
+      },
+      {
+        "id": "en10",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1194,
+        "offset_invariant": true
+      },
+      {
+        "id": "en11",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1047,
+        "offset_invariant": true
+      },
+      {
+        "id": "en12",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2022,
+        "offset_invariant": true
+      },
+      {
+        "id": "en13",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1303,
+        "offset_invariant": true
+      },
+      {
+        "id": "en14",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0964,
+        "offset_invariant": true
+      },
+      {
+        "id": "en15",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0934,
+        "offset_invariant": true
+      },
+      {
+        "id": "en16",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1266,
+        "offset_invariant": true
+      },
+      {
+        "id": "en17",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1503,
+        "offset_invariant": true
+      },
+      {
+        "id": "en18",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1537,
+        "offset_invariant": true
+      },
+      {
+        "id": "en19",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1614,
+        "offset_invariant": true
+      },
+      {
+        "id": "en20",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0327,
+        "offset_invariant": true
+      },
+      {
+        "id": "en21",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1312,
+        "offset_invariant": true
+      },
+      {
+        "id": "en22",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.207,
+        "offset_invariant": true
+      },
+      {
+        "id": "en23",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1274,
+        "offset_invariant": true
+      },
+      {
+        "id": "en24",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1355,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta01",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2844,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta02",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1857,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta03",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1819,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta04",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1846,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta05",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2022,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta06",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2272,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta07",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1867,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi01",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2459,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi02",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1862,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi03",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1499,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi04",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1274,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi05",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0416,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi06",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1029,
+        "offset_invariant": true
+      },
+      {
+        "id": "te01",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.2204,
+        "offset_invariant": true
+      },
+      {
+        "id": "edge01",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1415,
+        "offset_invariant": true
+      },
+      {
+        "id": "edge02",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.138,
+        "offset_invariant": true
+      },
+      {
+        "id": "edge03",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.1015,
+        "offset_invariant": true
+      }
+    ]
+  },
+  "baseline": {
+    "summary": {
+      "cases": 41,
+      "expected": 44,
+      "predicted": 51,
+      "matched": 41,
+      "false_positives": 10,
+      "false_negatives": 3,
+      "anchor_precision": 0.8039,
+      "anchor_recall": 0.9318,
+      "matched_due_exact": "38/41",
+      "empty_case_exact": "2/7",
+      "median_case_compute_ms": 0.0214,
+      "offset_invariant": true
+    },
+    "cases": [
+      {
+        "id": "en01",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3,
+        "due_correct": 3,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0497,
+        "offset_invariant": true
+      },
+      {
+        "id": "en02",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0338,
+        "offset_invariant": true
+      },
+      {
+        "id": "en03",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0214,
+        "offset_invariant": true
+      },
+      {
+        "id": "en04",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0201,
+        "offset_invariant": true
+      },
+      {
+        "id": "en05",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0207,
+        "offset_invariant": true
+      },
+      {
+        "id": "en06",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0193,
+        "offset_invariant": true
+      },
+      {
+        "id": "en07",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "check the 2.5 mm sample",
+            "2026-12-27"
+          ]
+        ],
+        "extra": [
+          "I need to check the 2"
+        ],
+        "p50_ms": 0.0197,
+        "offset_invariant": true
+      },
+      {
+        "id": "en08",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0191,
+        "offset_invariant": true
+      },
+      {
+        "id": "en09",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0208,
+        "offset_invariant": true
+      },
+      {
+        "id": "en10",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0194,
+        "offset_invariant": true
+      },
+      {
+        "id": "en11",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.018,
+        "offset_invariant": true
+      },
+      {
+        "id": "en12",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0331,
+        "offset_invariant": true
+      },
+      {
+        "id": "en13",
+        "expected": 0,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "I need to collect the parcel"
+        ],
+        "p50_ms": 0.0202,
+        "offset_invariant": true
+      },
+      {
+        "id": "en14",
+        "expected": 0,
+        "predicted": 2,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "I will call the dentist",
+          "But I will not call the dentist"
+        ],
+        "p50_ms": 0.0315,
+        "offset_invariant": true
+      },
+      {
+        "id": "en15",
+        "expected": 0,
+        "predicted": 2,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "I need to submit my poster",
+          "No need to submit my poster"
+        ],
+        "p50_ms": 0.0312,
+        "offset_invariant": true
+      },
+      {
+        "id": "en16",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0166,
+        "offset_invariant": true
+      },
+      {
+        "id": "en17",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0208,
+        "offset_invariant": true
+      },
+      {
+        "id": "en18",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0211,
+        "offset_invariant": true
+      },
+      {
+        "id": "en19",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.022,
+        "offset_invariant": true
+      },
+      {
+        "id": "en20",
+        "expected": 0,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "If I finish early I will call the shop"
+        ],
+        "p50_ms": 0.0211,
+        "offset_invariant": true
+      },
+      {
+        "id": "en21",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0193,
+        "offset_invariant": true
+      },
+      {
+        "id": "en22",
+        "expected": 2,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [
+          [
+            "read my notes",
+            null
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0265,
+        "offset_invariant": true
+      },
+      {
+        "id": "en23",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0128,
+        "offset_invariant": true
+      },
+      {
+        "id": "en24",
+        "expected": 1,
+        "predicted": 2,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [
+          "I will not book the ticket"
+        ],
+        "p50_ms": 0.0333,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta01",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0424,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta02",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0274,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta03",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0283,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta04",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0281,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta05",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0356,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta06",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0311,
+        "offset_invariant": true
+      },
+      {
+        "id": "ta07",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0255,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi01",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0389,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi02",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0334,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi03",
+        "expected": 1,
+        "predicted": 2,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [
+          "आज meeting नहीं करनी है"
+        ],
+        "p50_ms": 0.0359,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi04",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0221,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi05",
+        "expected": 0,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0058,
+        "offset_invariant": true
+      },
+      {
+        "id": "hi06",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [
+          [
+            "physics पढ़ना",
+            "2026-12-26"
+          ]
+        ],
+        "extra": [],
+        "p50_ms": 0.0082,
+        "offset_invariant": true
+      },
+      {
+        "id": "te01",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "due_correct": 2,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0356,
+        "offset_invariant": true
+      },
+      {
+        "id": "edge01",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0212,
+        "offset_invariant": true
+      },
+      {
+        "id": "edge02",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1,
+        "due_correct": 1,
+        "missing": [],
+        "extra": [],
+        "p50_ms": 0.0203,
+        "offset_invariant": true
+      },
+      {
+        "id": "edge03",
+        "expected": 0,
+        "predicted": 1,
+        "matched": 0,
+        "due_correct": 0,
+        "missing": [],
+        "extra": [
+          "I need to do groceries"
+        ],
+        "p50_ms": 0.0181,
+        "offset_invariant": true
+      }
+    ]
+  }
+}

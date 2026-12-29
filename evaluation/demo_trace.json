@@ -1,0 +1,119 @@
+{
+  "input": "I need to finish my assignment today. Submit lab report tomorrow.",
+  "synthetic_audio": true,
+  "tts": {
+    "latency_ms": 6226,
+    "request_id": "20261226_279ce4eb-a322-4c77-8608-b38bbcdfd271",
+    "provider": "Sarvam",
+    "source": "live",
+    "model": "bulbul:v4-flash",
+    "stage": "text-to-speech"
+  },
+  "transcript": {
+    "transcript": "I need to finish my assignment today, submit lab report tomorrow.",
+    "language": "en-IN",
+    "language_probability": 0.999,
+    "trace": {
+      "latency_ms": 728,
+      "request_id": "20261226_6bf82c3f-1255-4e59-b8d7-d8e15411bf8a",
+      "provider": "Sarvam",
+      "source": "live",
+      "model": "saaras:v4",
+      "stage": "speech-to-text"
+    },
+    "source": "live"
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "id": "3da8054728a6",
+        "title": "Finish assignment",
+        "evidence": "I need to finish my assignment today",
+        "span": {
+          "start": 0,
+          "end": 36
+        },
+        "deadline_quote": "today",
+        "due_date": "2026-12-26",
+        "duration_minutes": 120,
+        "urgency": "high",
+        "first_step": "Open the assignment brief and outline the remaining sections",
+        "clarification": null,
+        "priority_score": 61,
+        "status": "needs_review",
+        "origin": "sarvam"
+      },
+      {
+        "id": "3d1d58693056",
+        "title": "Submit lab report",
+        "evidence": "submit lab report tomorrow",
+        "span": {
+          "start": 38,
+          "end": 64
+        },
+        "deadline_quote": "tomorrow",
+        "due_date": "2026-12-27",
+        "duration_minutes": 60,
+        "urgency": "high",
+        "first_step": "Review the lab report draft for completeness and formatting",
+        "clarification": null,
+        "priority_score": 53,
+        "status": "needs_review",
+        "origin": "sarvam"
+      }
+    ],
+    "rejected": [],
+    "focus": [
+      {
+        "task_id": "3da8054728a6",
+        "title": "Finish assignment",
+        "minutes": 25,
+        "first_step": "Open the assignment brief and outline the remaining sections"
+      },
+      {
+        "task_id": "3d1d58693056",
+        "title": "Submit lab report",
+        "minutes": 25,
+        "first_step": "Review the lab report draft for completeness and formatting"
+      }
+    ],
+    "budget_minutes": 60,
+    "proposed_minutes": 50,
+    "verification": {
+      "candidates": 2,
+      "grounded": 2,
+      "rejected": 0
+    },
+    "attribution": {
+      "sarvam_tasks": 2,
+      "rule_tasks": 0
+    },
+    "reply": "Please review this draft and let me know if the titles and first steps are accurate and actionable.",
+    "source": "live",
+    "language": "en-IN",
+    "trace": [
+      {
+        "latency_ms": 626,
+        "request_id": "20261226_ed4ebc92-1c67-4b57-b2b2-174397fb56c2",
+        "provider": "Sarvam",
+        "source": "live",
+        "model": "sarvam-105b",
+        "stage": "task extraction",
+        "usage": {
+          "prompt_tokens": 329,
+          "completion_tokens": 162,
+          "total_tokens": 491,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "strategy": "span"
+      }
+    ],
+    "transcript": "I need to finish my assignment today, submit lab report tomorrow.",
+    "warning": null
+  }
+}

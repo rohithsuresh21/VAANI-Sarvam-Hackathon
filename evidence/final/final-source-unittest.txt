@@ -1,0 +1,55 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_cross_origin_rejected (test_api.ServiceTest.test_cross_origin_rejected) ... ok
+test_empty_audio (test_api.ServiceTest.test_empty_audio) ... ok
+test_health_and_headers (test_api.ServiceTest.test_health_and_headers) ... ok
+test_index (test_api.ServiceTest.test_index) ... ok
+test_invalid_language_rejected (test_api.ServiceTest.test_invalid_language_rejected) ... ok
+test_invalid_request_budget (test_api.ServiceTest.test_invalid_request_budget) ... ok
+test_live_analyze_contract (test_api.ServiceTest.test_live_analyze_contract) ... ok
+test_missing_key_fails_explicitly (test_api.ServiceTest.test_missing_key_fails_explicitly) ... ok
+test_sample_no_api_call (test_api.ServiceTest.test_sample_no_api_call) ... ok
+test_speech_contract (test_api.ServiceTest.test_speech_contract) ... ok
+test_transcribe_contract (test_api.ServiceTest.test_transcribe_contract) ... ok
+test_all_sample_evidence_grounded (test_engine.EngineTest.test_all_sample_evidence_grounded) ... ok
+test_ambiguous_date_requires_review (test_engine.EngineTest.test_ambiguous_date_requires_review) ... ok
+test_deadline_parser_only_explicit (test_engine.EngineTest.test_deadline_parser_only_explicit) ... ok
+test_duplicate_rejected (test_engine.EngineTest.test_duplicate_rejected) ... ok
+test_empty_extraction (test_engine.EngineTest.test_empty_extraction) ... ok
+test_exact_source_span (test_engine.EngineTest.test_exact_source_span) ... ok
+test_invented_deadline_rejected (test_engine.EngineTest.test_invented_deadline_rejected) ... ok
+test_invented_evidence_rejected (test_engine.EngineTest.test_invented_evidence_rejected) ... ok
+test_malformed_response (test_engine.EngineTest.test_malformed_response) ... ok
+test_prioritizes_deadline (test_engine.EngineTest.test_prioritizes_deadline) ... ok
+test_reject_string_duration (test_engine.EngineTest.test_reject_string_duration) ... ok
+test_suggested_schedule_bounded (test_engine.EngineTest.test_suggested_schedule_bounded) ... ok
+test_merge_does_not_duplicate_model_span (test_engine.HybridTest.test_merge_does_not_duplicate_model_span) ... ok
+test_overlapping_dates_abstain (test_engine.HybridTest.test_overlapping_dates_abstain) ... ok
+test_rule_negation_and_injection_rejected (test_engine.HybridTest.test_rule_negation_and_injection_rejected) ... ok
+test_rule_recovery_for_code_mix (test_engine.HybridTest.test_rule_recovery_for_code_mix) ... ok
+test_span_id_validation (test_engine.HybridTest.test_span_id_validation) ... ok
+test_api_coalesces_identical_inflight_requests (test_v2.ApiV2Tests.test_api_coalesces_identical_inflight_requests) ... ok
+test_arbitrary_local_preview_no_key (test_v2.ApiV2Tests.test_arbitrary_local_preview_no_key) ... ok
+test_plan_reject_duplicate_id (test_v2.ApiV2Tests.test_plan_reject_duplicate_id) ... ok
+test_composite_date (test_v2.LedgerTests.test_composite_date) ... ok
+test_day_and_time_keep_calendar_day (test_v2.LedgerTests.test_day_and_time_keep_calendar_day) ... ok
+test_decimal_and_unicode_offsets (test_v2.LedgerTests.test_decimal_and_unicode_offsets) ... ok
+test_ledger_unclassified_is_not_withheld (test_v2.LedgerTests.test_ledger_unclassified_is_not_withheld) ... ok
+test_model_repeated_segment_selection (test_v2.LedgerTests.test_model_repeated_segment_selection) ... ok
+test_multiple_dates_no_plan (test_v2.LedgerTests.test_multiple_dates_no_plan) ... ok
+test_negative_must_not (test_v2.LedgerTests.test_negative_must_not) ... ok
+test_relative_date (test_v2.LedgerTests.test_relative_date) ... ok
+test_repeated_quote_without_offset_rejected (test_v2.LedgerTests.test_repeated_quote_without_offset_rejected) ... ok
+test_repeated_spans_exact_offsets (test_v2.LedgerTests.test_repeated_spans_exact_offsets) ... ok
+test_revision_deadline_requires_review (test_v2.LedgerTests.test_revision_deadline_requires_review) ... ok
+test_unsupported_numeric_title (test_v2.LedgerTests.test_unsupported_numeric_title) ... ok
+test_withdrawn_and_third_party (test_v2.LedgerTests.test_withdrawn_and_third_party) ... ok
+test_bruteforce_utility_optimality (test_v2.PlannerTests.test_bruteforce_utility_optimality) ... ok
+test_covers_more_than_greedy (test_v2.PlannerTests.test_covers_more_than_greedy) ... ok
+test_cancelled_waiter_does_not_cancel_shared_work (test_v2.SingleFlightTests.test_cancelled_waiter_does_not_cancel_shared_work) ... ok
+test_concurrent_only_one_execution_and_cleanup (test_v2.SingleFlightTests.test_concurrent_only_one_execution_and_cleanup) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 0.340s
+
+OK

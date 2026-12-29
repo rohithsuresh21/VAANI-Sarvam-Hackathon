@@ -1,0 +1,232 @@
+{
+  "kind": "automated browser demonstration of developer-provided audio, not human usability test",
+  "actual_audio": "clean-02.wav",
+  "events": [
+    {
+      "at_s": 0.813,
+      "event": "live_server_configured"
+    },
+    {
+      "at_s": 1.726,
+      "event": "uploaded_clean_developer_voice"
+    },
+    {
+      "at_s": 8.66,
+      "event": "transcription_response",
+      "status": 200,
+      "transcript": "I need to submit my lab report today. I need to revise Skycross tomorrow. I might watch a movie.",
+      "trace": {
+        "latency_ms": 6912,
+        "request_id": "20261227_910f7e52-d89f-4a1a-a68e-a9444ffd7585",
+        "provider": "Sarvam",
+        "source": "live",
+        "model": "saaras:v4",
+        "stage": "speech-to-text"
+      }
+    },
+    {
+      "at_s": 11.106,
+      "event": "developer_review_correction_by_browser_automation",
+      "before": "I need to submit my lab report today. I need to revise Skycross tomorrow. I might watch a movie.",
+      "after": "I need to submit my lab report today. I need to revise calculus tomorrow. I might watch a movie."
+    },
+    {
+      "at_s": 12.617,
+      "event": "build_live_plan"
+    },
+    {
+      "at_s": 13.263,
+      "event": "analysis_response",
+      "status": 200,
+      "source": "live",
+      "task_count": 2,
+      "trace": [
+        {
+          "latency_ms": 625,
+          "request_id": "20261227_7cffb31b-e446-4f86-b7f3-a22dec9f7d75",
+          "provider": "Sarvam",
+          "source": "live",
+          "model": "sarvam-105b",
+          "stage": "task extraction",
+          "usage": {
+            "prompt_tokens": 364,
+            "completion_tokens": 155,
+            "total_tokens": 519,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "strategy": "span"
+        }
+      ]
+    },
+    {
+      "at_s": 16.088,
+      "event": "actions_confirmed",
+      "count": "2"
+    },
+    {
+      "at_s": 17.796,
+      "event": "focus_timer_started"
+    }
+  ],
+  "checks": [
+    "actual Saaras result shown in editable transcript",
+    "live plan with exact evidence offsets"
+  ],
+  "errors": [],
+  "transcription_http_status": 200,
+  "transcription": {
+    "transcript": "I need to submit my lab report today. I need to revise Skycross tomorrow. I might watch a movie.",
+    "language": "en-IN",
+    "language_probability": 0.999,
+    "trace": {
+      "latency_ms": 6912,
+      "request_id": "20261227_910f7e52-d89f-4a1a-a68e-a9444ffd7585",
+      "provider": "Sarvam",
+      "source": "live",
+      "model": "saaras:v4",
+      "stage": "speech-to-text"
+    },
+    "source": "live"
+  },
+  "corrected_transcript": "I need to submit my lab report today. I need to revise calculus tomorrow. I might watch a movie.",
+  "analysis_http_status": 200,
+  "analysis": {
+    "tasks": [
+      {
+        "id": "30666aecc21a",
+        "title": "Submit lab report",
+        "evidence": "I need to submit my lab report today",
+        "span": {
+          "start": 0,
+          "end": 36
+        },
+        "deadline_quote": "today",
+        "due_date": "2026-12-27",
+        "duration_minutes": 60,
+        "urgency": "high",
+        "first_step": "Gather all data and finalize the report draft",
+        "clarification": null,
+        "priority_score": 64,
+        "status": "needs_review",
+        "origin": "sarvam"
+      },
+      {
+        "id": "70bd747aa0c8",
+        "title": "Revise calculus",
+        "evidence": "I need to revise calculus tomorrow",
+        "span": {
+          "start": 38,
+          "end": 72
+        },
+        "deadline_quote": "tomorrow",
+        "due_date": "2026-12-28",
+        "duration_minutes": 60,
+        "urgency": "normal",
+        "first_step": "Review chapter notes and identify weak topics",
+        "clarification": null,
+        "priority_score": 40,
+        "status": "needs_review",
+        "origin": "sarvam"
+      }
+    ],
+    "rejected": [],
+    "focus": [
+      {
+        "task_id": "30666aecc21a",
+        "title": "Submit lab report",
+        "minutes": 20,
+        "first_step": "Gather all data and finalize the report draft",
+        "reason": "Priority and starter-block coverage"
+      },
+      {
+        "task_id": "70bd747aa0c8",
+        "title": "Revise calculus",
+        "minutes": 10,
+        "first_step": "Review chapter notes and identify weak topics",
+        "reason": "Priority and starter-block coverage"
+      }
+    ],
+    "budget_minutes": 30,
+    "proposed_minutes": 30,
+    "verification": {
+      "candidates": 2,
+      "grounded": 2,
+      "rejected": 0
+    },
+    "attribution": {
+      "sarvam_tasks": 2,
+      "rule_tasks": 0
+    },
+    "reply": "Please review the draft tasks to ensure they accurately reflect your commitments and intentions.",
+    "ledger": [
+      {
+        "id": 0,
+        "start": 0,
+        "end": 36,
+        "text": "I need to submit my lab report today",
+        "disposition": "action",
+        "reason": null,
+        "task_ids": [
+          "30666aecc21a"
+        ]
+      },
+      {
+        "id": 1,
+        "start": 38,
+        "end": 72,
+        "text": "I need to revise calculus tomorrow",
+        "disposition": "action",
+        "reason": null,
+        "task_ids": [
+          "70bd747aa0c8"
+        ]
+      },
+      {
+        "id": 2,
+        "start": 74,
+        "end": 95,
+        "text": "I might watch a movie",
+        "disposition": "withheld",
+        "reason": "conditional",
+        "task_ids": []
+      }
+    ],
+    "ledger_summary": {
+      "action": 2,
+      "withheld": 1,
+      "unclassified": 0
+    },
+    "source": "live",
+    "language": "en-IN",
+    "trace": [
+      {
+        "latency_ms": 625,
+        "request_id": "20261227_7cffb31b-e446-4f86-b7f3-a22dec9f7d75",
+        "provider": "Sarvam",
+        "source": "live",
+        "model": "sarvam-105b",
+        "stage": "task extraction",
+        "usage": {
+          "prompt_tokens": 364,
+          "completion_tokens": 155,
+          "total_tokens": 519,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "strategy": "span"
+      }
+    ],
+    "transcript": "I need to submit my lab report today. I need to revise calculus tomorrow. I might watch a movie.",
+    "warning": null,
+    "coalesced": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "local mode record disabled",
+    "local mode upload disabled",
+    "explicit alternate typed route",
+    "after local draft record remains disabled",
+    "after local draft upload remains disabled",
+    "local provenance remains visible",
+    "mobile no horizontal overflow",
+    "configured-live status enables record (status mocked)",
+    "configured-live status enables upload (status mocked)",
+    "configured-live capture guidance",
+    "configured-live draft CTA",
+    "no uncaught browser exceptions"
+  ],
+  "console_errors": [],
+  "mocked_live_status_only": true,
+  "passed": 12
+}

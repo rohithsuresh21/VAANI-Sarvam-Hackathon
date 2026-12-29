@@ -1,0 +1,23 @@
+{
+  "guide-intro": {
+    "text": "First, from voice note to action plan.",
+    "model": "bulbul:v4-flash",
+    "status": "200",
+    "latency_ms": 5935,
+    "request_id": "20261227_9bc629ac-4102-48a7-b595-58e056d4ab94"
+  },
+  "guide-transition": {
+    "text": "Next, the automated usability test. What went wrong, and what changed?",
+    "model": "bulbul:v4-flash",
+    "status": "200",
+    "latency_ms": 3957,
+    "request_id": "20261227_be176226-39fe-4326-889b-f8658a634a45"
+  },
+  "guide-result": {
+    "text": "One fewer blocked interaction. Same task.",
+    "model": "bulbul:v4-flash",
+    "status": "200",
+    "latency_ms": 3713,
+    "request_id": "20261227_8095ac59-25ef-4f9f-90ff-656c9a2518e6"
+  }
+}

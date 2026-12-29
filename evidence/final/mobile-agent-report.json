@@ -1,0 +1,109 @@
+{
+  "participant_type": "SIMULATED_BROWSER_AGENT_NOT_HUMAN",
+  "policy": "visible semantic control selection with deterministic recovery; no human participant",
+  "persona": "mobile-typed",
+  "goal": "On a phone-sized viewport, type my own note, review the plan and start a block.",
+  "version": "checkpoint3-fix",
+  "note": "I need to submit my lab report today. I need to revise calculus tomorrow. I might watch a movie.",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "events": [
+    {
+      "at_s": 1.55,
+      "kind": "observe",
+      "action": "Workspace loaded",
+      "detail": "VAANI — Voice to action"
+    },
+    {
+      "at_s": 1.808,
+      "kind": "click",
+      "action": "Editable note",
+      "detail": ""
+    },
+    {
+      "at_s": 2.734,
+      "kind": "type",
+      "action": "Enter original example-free note",
+      "detail": "I need to submit my lab report today. I need to revise calculus tomorrow. I might watch a movie."
+    },
+    {
+      "at_s": 3.246,
+      "kind": "select",
+      "action": "30-minute focus budget",
+      "detail": ""
+    },
+    {
+      "at_s": 3.408,
+      "kind": "click",
+      "action": "Build plan",
+      "detail": ""
+    },
+    {
+      "at_s": 5.09,
+      "kind": "observe",
+      "action": "Review draft and source",
+      "detail": "Confirm 2 actions\n→"
+    },
+    {
+      "at_s": 5.149,
+      "kind": "observe",
+      "action": "Review preselected actions",
+      "detail": "Confirm Submit my lab report today; Confirm Revise calculus tomorrow"
+    },
+    {
+      "at_s": 5.324,
+      "kind": "click",
+      "action": "Confirm actions",
+      "detail": ""
+    },
+    {
+      "at_s": 6.263,
+      "kind": "observe",
+      "action": "Confirmation result",
+      "detail": "2 actions confirmed on this device."
+    },
+    {
+      "at_s": 6.46,
+      "kind": "click",
+      "action": "Start a focus block",
+      "detail": ""
+    },
+    {
+      "at_s": 8.225,
+      "kind": "observe",
+      "action": "Focus session started",
+      "detail": "Timer has enabled Pause."
+    }
+  ],
+  "frictions": [],
+  "checks": {
+    "draft_visible": true,
+    "local_provenance_visible": true,
+    "confirmation_visible": true,
+    "timer_started": true,
+    "no_horizontal_overflow": true,
+    "console_clean": true
+  },
+  "network": [
+    {
+      "endpoint": "/status",
+      "status": 200
+    },
+    {
+      "endpoint": "/samples",
+      "status": 200
+    },
+    {
+      "endpoint": "/preview",
+      "status": 200
+    }
+  ],
+  "console_errors": [],
+  "selected_count": 2,
+  "elapsed_wall_s": 9.027,
+  "clicks": 4,
+  "blocked_interactions": 0,
+  "goal_completed": true
+}
